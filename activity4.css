@@ -1,0 +1,13 @@
+body {
+    text-align: center;
+    font-family: Helvetica, sans-serif;
+}
+
+#number {
+    font-size: 200px;
+    margin-top: 20px;
+}
+
+#number:hover {
+    cursor: pointer;
+}
